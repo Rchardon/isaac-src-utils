@@ -1,6 +1,6 @@
-## Speedrunning on older versions:
+# Speedrunning on older versions:
 
-# Download the version you want here :
+## Download the version you want here :
 
 - 1.06.J787 (https://mega.nz/file/Xfwi3YaT#xpVj4t5nmgg4Sx2FlpOCXLDt3pvCfAKdZbHlmkvCNCA)
 - 1.06.J791 (https://mega.nz/file/iOoyAITJ#qgqbHw4jErm4QHa1POtKdhPjZa3YJ_nEZQu3XIrgSPc)
