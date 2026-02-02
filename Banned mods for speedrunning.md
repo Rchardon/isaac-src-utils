@@ -1,0 +1,7 @@
+- External Item Description
+- Racing+ (Racing+ has its own categories)
+- Dance Specialist (Because the mod can tell you if there's a Q4 item in a big room without seeing it)
+- Any mod that gives an advantage (like tinted rock resprite mods or Treasure room always next to the starting room mod)
+- Any content mod
+- Any translation mod that isn't a binary patch (because translations are made in the same file as the one that determine active item charges)
+- Repentogon (Because it fixes some bugs and adds some QoL, it's a slightly modified vanilla)
